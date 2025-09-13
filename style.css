@@ -1,0 +1,507 @@
+/* Reset default styles */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  background-color: #1a1a1a;
+
+  color: #e0e0e0;
+
+  line-height: 1.6;
+
+  scroll-behavior: smooth;
+
+}
+
+/* Container */
+
+.container {
+
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 0 20px;
+
+}
+
+/* Header */
+
+.site-header {
+
+  background-color: #222;
+
+  padding: 20px 0;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 100;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+
+}
+
+.header-inner {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+.logo {
+
+  font-size: 1.8rem;
+
+  font-weight: 700;
+
+  color: #00c4cc;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+
+}
+
+.nav a {
+
+  color: #e0e0e0;
+
+  text-decoration: none;
+
+  margin-left: 20px;
+
+  font-size: 1rem;
+
+  transition: color 0.3s ease, transform 0.3s ease;
+
+}
+
+.nav a:hover {
+
+  color: #00c4cc;
+
+  transform: translateY(-2px);
+
+}
+
+/* Hero Section */
+
+.hero {
+
+  display: flex;
+
+  align-items: center;
+
+  min-height: 80vh;
+
+  padding: 40px 0;
+
+}
+
+.hero-left {
+
+  flex: 1;
+
+}
+
+.hero-left h2 {
+
+  font-size: 2.5rem;
+
+  margin-bottom: 10px;
+
+}
+
+.hero-left .name {
+
+  color: #00c4cc;
+
+}
+
+.tagline {
+
+  font-size: 1.2rem;
+
+  color: #b0b0b0;
+
+  margin-bottom: 20px;
+
+}
+
+.cta-row .btn {
+
+  margin-right: 10px;
+
+}
+
+.hero-right {
+
+  flex: 1;
+
+  text-align: center;
+
+}
+
+.profile-wrap img {
+
+  border-radius: 50%;
+
+  border: 4px solid #00c4cc;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.profile-wrap img:hover {
+
+  transform: scale(1.05);
+
+  box-shadow: 0 0 20px rgba(0, 196, 204, 0.5);
+
+}
+
+/* Card Sections */
+
+.card {
+
+  background-color: #333;
+
+  padding: 40px;
+
+  margin: 40px 0;
+
+  border-radius: 10px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+  animation: fadeIn 1s ease-out;
+
+}
+
+@keyframes fadeIn {
+
+  from {
+
+    opacity: 0;
+
+    transform: translateY(20px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+  }
+
+}
+
+h3 {
+
+  font-size: 2rem;
+
+  color: #00c4cc;
+
+  margin-bottom: 20px;
+
+}
+
+p, li {
+
+  font-size: 1rem;
+
+  color: #e0e0e0;
+
+}
+
+/* Education Section */
+
+.edu h4 {
+
+  font-size: 1.3rem;
+
+  color: #ffffff;
+
+  margin-bottom: 5px;
+
+}
+
+/* Projects Section */
+
+.projects-list {
+
+  list-style: none;
+
+}
+
+.projects-list li {
+
+  margin-bottom: 15px;
+
+  padding-left: 20px;
+
+  position: relative;
+
+}
+
+.projects-list li::before {
+
+  content: '→';
+
+  color: #00c4cc;
+
+  position: absolute;
+
+  left: 0;
+
+}
+
+/* Contact Section */
+
+.contact-info p {
+
+  margin: 10px 0;
+
+}
+
+.contact-info a {
+
+  color: #00c4cc;
+
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+
+}
+
+.contact-info a:hover {
+
+  color: #ffffff;
+
+}
+
+/* Form Styling */
+
+form {
+
+  display: grid;
+
+  gap: 15px;
+
+  max-width: 600px;
+
+  margin-bottom: 20px;
+
+}
+
+.form-row {
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+label {
+
+  font-size: 1rem;
+
+  color: #ffffff;
+
+  margin-bottom: 5px;
+
+}
+
+input,
+
+textarea {
+
+  padding: 10px;
+
+  border: 1px solid #555;
+
+  border-radius: 5px;
+
+  background-color: #2a2a2a;
+
+  color: #e0e0e0;
+
+  font-size: 1rem;
+
+  transition: border-color 0.3s ease;
+
+}
+
+input:focus,
+
+textarea:focus {
+
+  outline: none;
+
+  border-color: #00c4cc;
+
+  box-shadow: 0 0 5px rgba(0, 196, 204, 0.5);
+
+}
+
+textarea {
+
+  resize: vertical;
+
+}
+
+.form-actions {
+
+  display: flex;
+
+  gap: 10px;
+
+}
+
+.form-msg {
+
+  margin-top: 10px;
+
+  font-size: 0.9rem;
+
+  color: #00c4cc;
+
+}
+
+/* Buttons */
+
+.btn {
+
+  display: inline-block;
+
+  padding: 10px 20px;
+
+  background-color: #00c4cc;
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  border-radius: 5px;
+
+  font-weight: 600;
+
+  transition: background-color 0.3s ease, transform 0.3s ease;
+
+}
+
+.btn:hover {
+
+  background-color: #009ba1;
+
+  transform: translateY(-2px);
+
+}
+
+.btn.ghost {
+
+  background-color: transparent;
+
+  border: 2px solid #00c4cc;
+
+  color: #00c4cc;
+
+}
+
+.btn.ghost:hover {
+
+  background-color: #00c4cc;
+
+  color: #ffffff;
+
+}
+
+/* Footer */
+
+.site-footer {
+
+  background-color: #222;
+
+  padding: 20px 0;
+
+  text-align: center;
+
+}
+
+.site-footer small {
+
+  font-size: 0.9rem;
+
+  color: #b0b0b0;
+
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+  .hero {
+
+    flex-direction: column;
+
+    text-align: center;
+
+  }
+
+  .hero-left,
+
+  .hero-right {
+
+    flex: none;
+
+    width: 100%;
+
+  }
+
+  .hero-right {
+
+    margin-top: 20px;
+
+  }
+
+  .nav {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+  }
+
+  .nav a {
+
+    margin-left: 10px;
+
+  }
+
+  .profile-wrap img {
+
+    width: 150px;
+
+  }
+
+}
